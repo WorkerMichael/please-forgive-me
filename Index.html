@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The "I'm So Sorry" Portal</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff5f5;
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(255, 182, 193, 0.4);
+            max-width: 400px;
+            width: 90%;
+        }
+        h1 { color: #ff6b6b; margin-bottom: 0.5rem; }
+        p { line-height: 1.6; font-size: 1.1rem; }
+        .status-badge {
+            display: inline-block;
+            background: #ffe3e3;
+            color: #ff4757;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+        .voucher-grid {
+            margin-top: 1.5rem;
+            display: grid;
+            gap: 10px;
+        }
+        .voucher {
+            background: #f8f9fa;
+            border: 1px dashed #ffb6c1;
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .voucher:hover { transform: scale(1.03); background: #fff0f3; }
+        .btn {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 1rem;
+            margin-top: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+        }
+        #message { display: none; margin-top: 1rem; font-weight: bold; color: #2ed573; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="status-badge">⚠️ SYSTEM ERROR: SLEEP_MODE_ACTIVE</div>
+    <h1>I'm Sorry, Baby 🥺</h1>
+    <p>My brain hit 0% battery right when it should have been at 100% for you. I fell asleep like a total dummy, and I hate that I missed our time.</p>
+    
+    <p>To make it up to you, please select a "Redemption Token":</p>
+    
+    <div class="voucher-grid">
+        <div class="voucher" onclick="redeem('The "I stay awake for the whole movie" card')">🎬 Movie Night (I'm caffeine-loaded)</div>
+        <div class="voucher" onclick="redeem('A breakfast delivery at your door')">☕ Morning Coffee & Pastries</div>
+        <div class="voucher" onclick="redeem('One night of me being the Designated Driver')">🚗 Designated Driver for your next GNO</div>
+        <div class="voucher" onclick="redeem('A dinner of your choice, no complaints')">🍝 Fancy Dinner (My Treat)</div>
+    </div>
+
+    <button class="btn" onclick="accept()">Click to Forgive?</button>
+    <div id="message">Forgiveness Processed! ❤️ Sending 1,000,000 hugs...</div>
+</div>
+
+<script>
+    function redeem(item) {
+        alert("Selection Locked: " + item + "\n\nI owe you this! Screenshot this and send it to me.");
+    }
+    function accept() {
+        document.getElementById('message').style.display = 'block';
+        confetti();
+    }
+</script>
+
+</body>
+</html>
